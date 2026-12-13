@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://igor-mi8.github.io/kvadrat/sitemap.xml
